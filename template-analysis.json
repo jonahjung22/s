@@ -1,0 +1,172 @@
+{
+    "title": {
+        "text": "Grandma's Kimchi Fried Rice",
+        "children": [
+            {
+                "type": "emoji",
+                "content": { "text": "🥇" }
+            },
+            {
+                "type": "emoji",
+                "content": { "text": "❤️" }
+            },
+            {
+                "type": "emoji",
+                "content": { "text": "🍗" }
+            }
+        ]
+    },
+    "sections": [
+        {
+            "type": "column_list",
+            "content": {
+                "children": [
+                    {
+                        "type": "column",
+                        "content": {
+                            "children": [
+                                {
+                                    "type": "header",
+                                    "content": {
+                                        "text": "Ingredients List",
+                                        "background_color": "red"
+                                    }
+                                },
+                                {
+                                    "type": "bulleted_list",
+                                    "content": {
+                                        "children": [
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "1 cup of kimchi"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "3 cups of steamed rice"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "1 egg"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Half teaspoon of minced garlic"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Half tablespoon of sesame oil"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Half a cup of kimchi juice"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "2 tablespoons of sesame seeds"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Thinly sliced green onions"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Shredded roasted seaweed"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "column",
+                        "content": {
+                            "children": [
+                                {
+                                    "type": "header",
+                                    "content": {
+                                        "text": "Step-by-Step Recipe",
+                                        "background_color": "yellow"
+                                    }
+                                },
+                                {
+                                    "type": "numbered_list",
+                                    "content": {
+                                        "children": [
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Add oil and garlic to a medium high heat pan"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Add kimchi to pan until cooked 80%"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Add the rice and kimchi juice and mix thoroughly"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Mix in the sesame oil and remove the pan from heat"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Cook a sunnyside up egg"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Serve the kimchi fried rice on a plate, topped with the egg"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Garnish dish with green onion and the shredded seaweed"
+                                                }
+                                            },
+                                            {
+                                                "type": "text",
+                                                "content": {
+                                                    "text": "Enjoy!"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
